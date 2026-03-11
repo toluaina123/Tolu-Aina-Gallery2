@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}}</title>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Patrick Hand SC', cursive;
+      background: #6b6b6b;
+      color: white;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1100px;
+      margin: 40px auto;
+      background: #7a7a7a;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 0 14px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 44px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .page-note {
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .welcome-message {
+      text-align: center;
+      font-size: 24px;
+      margin-top: -5px;
+      margin-bottom: 25px;
+    }
+
+    .test-note {
+      text-align: center;
+      font-size: 18px;
+      margin-top: 12px;
+    }
+
+    form {
+      width: 340px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    input {
+      padding: 12px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Patrick Hand SC', cursive;
+    }
+
+    button,
+    .btn-link {
+      padding: 12px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      background: #333;
+      color: white;
+      font-family: 'Patrick Hand SC', cursive;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    button:hover,
+    .btn-link:hover {
+      transform: scale(1.03);
+      opacity: 0.9;
+    }
+
+    button:active,
+    .btn-link:active {
+      transform: scale(0.98);
+    }
+
+    .secondary-btn {
+      background: #505050;
+    }
+
+    .error {
+      color: #ffd6d6;
+      text-align: center;
+      margin-top: 14px;
+      font-size: 20px;
+    }
+
+    .success {
+      color: #d9ffd9;
+      text-align: center;
+      margin-top: 14px;
+      font-size: 20px;
+    }
+
+    .links {
+      width: 340px;
+      margin: 14px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 25px;
+    }
+
+    .user-menu {
+      position: relative;
+      display: inline-block;
+      font-size: 22px;
+      cursor: pointer;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .user-menu:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .logout-link {
+      display: none;
+      position: absolute;
+      top: 45px;
+      right: 0;
+      background: #333;
+      color: white;
+      border-radius: 8px;
+      padding: 8px 14px;
+      text-decoration: none;
+      white-space: nowrap;
+      z-index: 100;
+    }
+
+    .user-menu:hover .logout-link {
+      display: block;
+    }
+
+    .single-gallery {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 30px;
+    }
+
+    .single-image-card {
+      width: 50%;
+      min-width: 320px;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .single-image-card img {
+      width: 100%;
+      height: 60vh;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+    }
+
+    .artist-caption {
+      margin-top: 16px;
+      font-size: 30px;
+      letter-spacing: 1px;
+    }
+
+    .footer-note {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 18px;
+      opacity: 0.85;
+    }
+
+    a {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    {{{body}}}
+    <p class="footer-note">WEB322 Gallery 2 Project</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<h1>Music Legends Gallery</h1>
+<h2>Account Registration</h2>
+<p class="page-note">Create an account to register for the gallery experience.</p>
+
+<form method="POST" action="/register">
+  <input type="email" name="email" placeholder="Email" required>
+  <input type="password" name="password" placeholder="Password" required>
+  <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+  <button type="submit">Create Account</button>
+</form>
+
+<div class="links">
+  <a href="/" class="btn-link secondary-btn">Back to Login</a>
+</div>
+
+{{#if error}}
+  <p class="error">{{error}}</p>
+{{/if}}
+
+{{#if success}}
+  <p class="success">{{success}}</p>
+{{/if}}

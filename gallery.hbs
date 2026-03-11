@@ -1,0 +1,20 @@
+<h1>Music Legends Gallery</h1>
+<p class="welcome-message">Welcome, {{artistName}} fan!</p>
+
+<div class="top-bar">
+  <div class="user-menu">
+    Logged in as: {{username}}
+    <a href="/logout" class="logout-link">Logout</a>
+  </div>
+</div>
+
+{{#if noImage}}
+  <p class="error">This account is valid, but no gallery image has been assigned yet.</p>
+{{else}}
+  <div class="single-gallery">
+    <div class="single-image-card">
+      <img src="/images/{{imageFile}}" alt="{{artistName}}">
+      <p class="artist-caption">{{artistName}}</p>
+    </div>
+  </div>
+{{/if}}

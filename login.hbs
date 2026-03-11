@@ -1,0 +1,19 @@
+<h1>Music Legends Gallery</h1>
+<h2>Login</h2>
+<p class="page-note">Enter your username and password to access your artist gallery.</p>
+
+<form method="POST" action="/login">
+  <input type="text" name="username" placeholder="Username" required>
+  <input type="password" name="password" placeholder="Password" required>
+  <button type="submit">Login</button>
+</form>
+
+<p class="test-note">Example login: kanye@music.com</p>
+
+<div class="links">
+  <a href="/register" class="btn-link secondary-btn">Create Account</a>
+</div>
+
+{{#if error}}
+  <p class="error">{{error}}</p>
+{{/if}}
